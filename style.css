@@ -1,0 +1,249 @@
+:root {
+  --bg: #FAFAF8;
+  --surface: #FFFFFF;
+  --text-primary: #1A1A18;
+  --text-secondary: #5A5A56;
+  --text-muted: #8A8A84;
+  --border: #E4E4E0;
+  --accent: #0F6E56;
+  --accent-bg: #E1F5EE;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+a { color: inherit; }
+
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Nav */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 0;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.nav .brand {
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--text-primary);
+}
+.nav .links a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  margin-left: 1.5rem;
+  font-size: 0.95rem;
+}
+.nav .links a:first-child { margin-left: 0; }
+.nav .links a:hover { color: var(--accent); }
+
+/* Hero */
+.hero { padding: 2.5rem 0 2rem; }
+.hero h1 {
+  font-size: 2rem;
+  margin: 0 0 0.5rem;
+  letter-spacing: -0.02em;
+}
+.hero .tagline {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* Philosophy block */
+.philosophy {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem 1.75rem;
+  margin: 0 0 2.5rem;
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+}
+.philosophy strong { color: var(--text-primary); }
+
+/* Landing project cards */
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+@media (max-width: 640px) {
+  .projects-grid { grid-template-columns: 1fr; }
+}
+
+.project-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.project-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+
+.project-card .media {
+  aspect-ratio: 16 / 10;
+  background: var(--accent-bg);
+  overflow: hidden;
+}
+.project-card .media video,
+.project-card .media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.project-card .body { padding: 1.25rem 1.5rem; }
+.project-card h3 { margin: 0 0 0.4rem; font-size: 1.15rem; }
+.project-card p { margin: 0 0 0.9rem; color: var(--text-secondary); font-size: 0.95rem; }
+
+.tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.tag {
+  font-size: 0.78rem;
+  color: var(--accent);
+  background: var(--accent-bg);
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+}
+
+/* Footer */
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 2rem 0 3rem;
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  font-size: 0.95rem;
+}
+.footer a { color: var(--text-secondary); text-decoration: none; }
+.footer a:hover { color: var(--accent); }
+
+/* Case study project header */
+.project-header { padding: 2rem 0 1rem; }
+.project-header h1 { font-size: 1.9rem; margin: 0 0 0.5rem; }
+.project-header .tagline {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin: 0 0 1rem;
+}
+
+/* Opening CTA */
+.opening-cta {
+  border-left: 3px solid var(--accent);
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  margin: 1.5rem 0 2rem;
+}
+.opening-cta .headline {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+}
+.opening-cta p { color: var(--text-secondary); margin: 0; }
+
+/* System note (cross-links between EconsGPT family) */
+.system-note {
+  background: var(--accent-bg);
+  border-radius: 8px;
+  padding: 0.85rem 1.1rem;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  margin: 0 0 2rem;
+}
+.system-note a { color: var(--accent); font-weight: 600; text-decoration: none; }
+.system-note a:hover { text-decoration: underline; }
+
+/* Beats */
+.beat {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.beat .media {
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--accent-bg);
+  aspect-ratio: 16/9;
+  margin-bottom: 1.25rem;
+}
+.beat .media video,
+.beat .media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.beat h3 { margin: 0 0 0.75rem; font-size: 1.2rem; }
+.beat .field { margin-bottom: 0.6rem; font-size: 0.97rem; }
+.beat .field .label { font-weight: 600; color: var(--text-primary); }
+.beat .field .value { color: var(--text-secondary); }
+
+/* Summary card beats (EconsGPT hub — no media, links out) */
+.summary-beat {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  padding: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+.summary-beat h3 { margin: 0 0 0.5rem; font-size: 1.15rem; }
+.summary-beat p { color: var(--text-secondary); margin: 0 0 1rem; font-size: 0.97rem; }
+.summary-beat .goto {
+  display: inline-block;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+}
+.summary-beat .goto:hover { text-decoration: underline; }
+
+/* Closing CTA */
+.closing-cta {
+  text-align: center;
+  padding: 1.5rem 0 3rem;
+}
+.closing-cta a {
+  display: inline-block;
+  margin: 0.4rem 0.4rem;
+  padding: 0.65rem 1.3rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+}
+.closing-cta a.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+.closing-cta a.primary:hover { opacity: 0.9; }
+.closing-cta a:not(.primary):hover { border-color: var(--accent); color: var(--accent); }
+.closing-cta .note {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 0.5rem;
+}

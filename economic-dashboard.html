@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economic Dashboard — Syawaluddin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="nav">
+    <a class="brand" href="index.html">Syawal</a>
+    <div class="links">
+      <a href="https://github.com/syawaladon/economics-dashboard" target="_blank">GitHub</a>
+      <a href="index.html">Portfolio</a>
+    </div>
+  </nav>
+
+  <div class="project-header">
+    <h1>Economic Dashboard</h1>
+    <p class="tagline">The Visualize layer behind EconsGPT.</p>
+    <div class="tags">
+      <span class="tag">Streamlit</span>
+      <span class="tag">Plotly</span>
+      <span class="tag">SQLite</span>
+      <span class="tag">World Bank API</span>
+    </div>
+  </div>
+
+  <div class="opening-cta">
+    <p class="headline">Thirty numbers a page can't show — but a map can.</p>
+    <p>GDP, inflation, and unemployment across 20 countries aren't one story, they're twenty at once. This dashboard is where those numbers become something you can actually explore.</p>
+  </div>
+
+  <div class="system-note">
+    Part of a connected system — this dashboard works alongside <a href="economic-analysis.html">Economic Analysis</a>, which handles AI interpretation, and <a href="economic-machine.html">Economic Machine</a>, which handles forecasting. See the full picture on the <a href="econsgpt.html">EconsGPT hub page</a>.
+  </div>
+
+  <div class="beat">
+    <div class="media">
+      <img src="assets/images/dashboard-correlation-heatmap.png" alt="Correlation heatmap of GDP, inflation, and unemployment">
+    </div>
+    <h3>General Overview</h3>
+    <div class="field"><span class="label">Problem:</span> <span class="value">No single view shows how GDP, inflation, and unemployment relate to each other across countries at once.</span></div>
+    <div class="field"><span class="label">What I built:</span> <span class="value">A high-level dashboard with correlation heatmaps and category breakdowns, so patterns across indicators show up before drilling into any one country.</span></div>
+    <div class="field"><span class="label">Decision:</span> <span class="value">Led with correlation (inflation vs. unemployment) rather than raw rankings first, since the relationship between indicators is often more revealing than any single number.</span></div>
+    <div class="field"><span class="label">What's next:</span> <span class="value">Add a time-series trend view, not just a current snapshot.</span></div>
+  </div>
+
+  <div class="beat">
+    <div class="media">
+      <img src="assets/images/dashboard-gdp-choropleth.png" alt="Choropleth map of GDP per capita across G20 countries">
+    </div>
+    <h3>GDP Analysis</h3>
+    <div class="field"><span class="label">Problem:</span> <span class="value">GDP per capita numbers alone don't show how countries actually compare, or where the gaps are.</span></div>
+    <div class="field"><span class="label">What I built:</span> <span class="value">A dedicated GDP view — rankings, income-group distribution, and a choropleth map — with a dynamic range slider to filter by GDP band.</span></div>
+    <div class="field"><span class="label">Decision:</span> <span class="value">Used a choropleth map as the anchor visual, since geographic patterns in GDP are often more intuitive than a sorted bar list.</span></div>
+    <div class="field"><span class="label">What's next:</span> <span class="value">Layer historical GDP trend lines per country on top of the current snapshot.</span></div>
+  </div>
+
+  <div class="beat">
+    <div class="media">
+      <img src="assets/images/dashboard-inflation-unemployment.png" alt="Scatter plot of inflation versus unemployment, bubble size representing GDP per capita">
+    </div>
+    <h3>Inflation & Unemployment Analysis</h3>
+    <div class="field"><span class="label">Problem:</span> <span class="value">Inflation and unemployment are usually reported as isolated headline numbers, disconnected from labor market context.</span></div>
+    <div class="field"><span class="label">What I built:</span> <span class="value">Parallel dedicated views for inflation and unemployment, each with rankings, distribution, maps, and dynamic filtering — plus a combined scatter view weighing all three indicators at once.</span></div>
+    <div class="field"><span class="label">Decision:</span> <span class="value">Mirrored the same visual structure across both indicators deliberately, so switching between them feels consistent rather than like two different tools.</span></div>
+    <div class="field"><span class="label">What's next:</span> <span class="value">Add a combined "labor market health" score blending both indicators.</span></div>
+  </div>
+
+  <div class="closing-cta">
+    <a class="primary" href="https://economic-g20-dashboard.streamlit.app/" target="_blank">Open live dashboard</a>
+    <a href="https://github.com/syawaladon/economics-dashboard" target="_blank">View on GitHub</a>
+    <a href="econsgpt.html">Back to EconsGPT</a>
+    <a href="index.html">Back to portfolio</a>
+    <span class="note">First load may take a few seconds to wake up.</span>
+  </div>
+
+</div>
+</body>
+</html>
