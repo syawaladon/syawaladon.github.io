@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoSync MY | Syawal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="nav">
+    <a class="brand" href="index.html">Syawal</a>
+    <div class="links">
+      <a href="https://github.com/syawaladon/ecosync-my" target="_blank">GitHub</a>
+      <a href="index.html">Portfolio</a>
+    </div>
+  </nav>
+
+  <div class="project-header">
+    <h1>EcoSync MY</h1>
+    <p class="tagline">DOSM Datathon 2026 | August to October 2026</p>
+    <div class="tags">
+      <span class="tag">Power BI</span>
+      <span class="tag">DAX</span>
+      <span class="tag">Python</span>
+      <span class="tag">LSTM</span>
+      <span class="tag">LightGBM</span>
+      <span class="tag">SHAP</span>
+    </div>
+  </div>
+
+  <div class="opening-cta">
+    <p class="headline">Tourism growth is not reaching every state equally.</p>
+    <p>Six states received 56.3% of 290.1 million domestic visits in 2025. Busy states face pressure on roads, transport and prices while quieter states miss the benefit. EcoSync MY is a decision-support tool that shows which states are ready for more visitors and which are already stretched.</p>
+  </div>
+
+  <div class="stat-row">
+    <div class="stat"><strong>10</strong><span>official datasets</span></div>
+    <div class="stat"><strong>16</strong><span>Malaysian states</span></div>
+    <div class="stat"><strong>3</strong><span>analytical engines</span></div>
+    <div class="stat"><strong>5</strong><span>dashboard tabs</span></div>
+    <div class="stat"><strong>92</strong><span>DAX measures</span></div>
+  </div>
+
+  <div class="system-note">
+    Team project by Metric Minds (4 members). I was team leader. Supervised by Ts. Khairul Azizan bin Suda. Data sources: DOSM, OpenDOSM, data.gov.my and Tourism Malaysia.
+  </div>
+
+  <div class="beat">
+    <div class="media">
+      <video src="assets/videos/ecosync-overview.mp4" poster="assets/images/ecosync-overview.png" controls preload="metadata" playsinline></video>
+    </div>
+    <h3>Overview</h3>
+    <div class="field"><span class="label">What it shows:</span> <span class="value">The state-by-state picture of tourism readiness and visitor numbers across all 16 Malaysian states.</span></div>
+    <div class="field"><span class="label">Why it matters:</span> <span class="value">Visitors are concentrated in a few states. The overview makes that imbalance visible before any modelling starts.</span></div>
+    <div class="field"><span class="label">Data:</span> <span class="value">10 official datasets from DOSM, OpenDOSM, data.gov.my and Tourism Malaysia feed the dashboard.</span></div>
+  </div>
+
+  <div class="beat">
+    <div class="media">
+      <video src="assets/videos/ecosync-business-visitors.mp4" controls preload="metadata" playsinline></video>
+    </div>
+    <h3>Business and visitors</h3>
+    <div class="field"><span class="label">What it shows:</span> <span class="value">Where domestic visitors go and how that lines up with business activity in each state.</span></div>
+    <div class="field"><span class="label">How it works:</span> <span class="value">The tab reads from the same Power BI data model as the rest of the dashboard, which has 35 tables and 23 relationships.</span></div>
+  </div>
+
+  <div class="beat">
+    <div class="media">
+      <video src="assets/videos/ecosync-costs.mp4" controls preload="metadata" playsinline></video>
+    </div>
+    <h3>Costs</h3>
+    <div class="field"><span class="label">What it shows:</span> <span class="value">Transport cost analysis by state.</span></div>
+    <div class="field"><span class="label">How it works:</span> <span class="value">A LightGBM transport cost model, with SHAP used to explain which factors drive its predictions.</span></div>
+    <div class="field"><span class="label">Result:</span> <span class="value">The model scored an R² of -0.17, which means it did not beat a simple average. The team reported this openly instead of hiding it.</span></div>
+  </div>
+
+  <div class="beat">
+    <div class="media">
+      <video src="assets/videos/ecosync-model-results.mp4" controls preload="metadata" playsinline></video>
+    </div>
+    <h3>Model results</h3>
+    <div class="field"><span class="label">What it shows:</span> <span class="value">A bidirectional LSTM visitor forecast compared against a naive baseline.</span></div>
+    <div class="field"><span class="label">Result:</span> <span class="value">The simple baseline won, with about 2.5% error against 4.1% for the neural network.</span></div>
+    <div class="field"><span class="label">Why it matters:</span> <span class="value">A fair comparison against a simple baseline is what shows whether a complex model earns its place. Here it did not, and the dashboard says so.</span></div>
+  </div>
+
+  <div class="beat">
+    <div class="media">
+      <video src="assets/videos/ecosync-what-if.mp4" controls preload="metadata" playsinline></video>
+    </div>
+    <h3>What-if planner</h3>
+    <div class="field"><span class="label">What it shows:</span> <span class="value">A weighted readiness ranking of the 16 states, combined with state similarity.</span></div>
+    <div class="field"><span class="label">How it works:</span> <span class="value">Users change the weights and watch the state ranking update. The full dashboard runs on 92 DAX measures.</span></div>
+  </div>
+
+  <div class="closing-cta">
+    <a class="primary" href="https://github.com/syawaladon/ecosync-my" target="_blank">View on GitHub</a>
+    <a href="index.html">Back to portfolio</a>
+  </div>
+
+</div>
+</body>
+</html>

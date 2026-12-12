@@ -3,70 +3,247 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Syawaluddin — Portfolio</title>
+<title>Muhammad Syawaluddin Bin Adzran | Portfolio</title>
+<meta name="description" content="Analytical Economics undergraduate at UniKL. Data analytics and data science projects built on economic datasets. Available for internship from 1 March 2027 to 18 June 2027.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="wrap">
 
   <nav class="nav">
-    <a class="brand" href="index.html">MUHAMMAD SYAWALUDDIN BIN ADZRAN</a>
+    <a class="brand" href="#top">Syawal</a>
     <div class="links">
-      <a href="https://github.com/syawaladon" target="_blank">GitHub</a>
-      <a href="https://www.linkedin.com/in/muhammad-syawaluddin-bin-adzran" target="_blank">LinkedIn</a>
-      <a href="mailto:syawaluddin.adzran@gmail.com">Email</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
     </div>
   </nav>
 
-  <section class="hero">
-    <h1>Syawal</h1>
-    <p class="tagline">Analytical Economics student. Human-directed, AI-accelerated.</p>
+  <header class="hero" id="top">
+    <p class="name">MUHAMMAD SYAWALUDDIN BIN ADZRAN</p>
+    <p class="headline">Analytical Economics @ UniKL | VP, AEA 2026 | Aspiring Data Analyst</p>
+    <p class="availability">Available for internship: 1 March 2027 to 18 June 2027</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="assets/resume.pdf" target="_blank">Download Resume</a>
+      <a class="btn" href="https://github.com/syawaladon" target="_blank">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/muhammad-syawaluddin-bin-adzran" target="_blank">LinkedIn</a>
+      <a class="btn" href="mailto:syawaluddin.adzran@gmail.com">Email</a>
+    </div>
+  </header>
+
+  <section class="about-card">
+    <p>Analytical Economics undergraduate at Universiti Kuala Lumpur (June 2024 to July 2027) with a CGPA of 3.66 out of 4.00. My focus is economic research, data analytics and evidence-based decision-making. I build projects on economic datasets that turn complex data into clear insights, using Python, SQL and Power BI.</p>
+    <p class="small"><strong>Relevant coursework:</strong> Statistics, Econometrics, Forecasting, Mathematical Economics, Financial Economics.</p>
   </section>
 
-  <div class="philosophy">
-    I believe the analyst's job is changing — from doing the work alone, to <strong>directing AI to do it faster</strong>, then verifying and acting on what it produces. These two projects are how I tested that belief.
-  </div>
+  <section id="projects">
+    <p class="section-label">Projects</p>
 
-  <div class="projects-grid">
-
-    <a href="ringgit-reality.html" class="project-card">
-      <div class="media">
-        <video autoplay loop muted playsinline src="assets/videos/reality-calculator.mp4"></video>
+    <article class="project" data-project="ecosync-my">
+      <div class="project-media">
+        <div class="video-frame"><video src="assets/videos/ecosync-overview.mp4" poster="assets/images/ecosync-overview.png" controls preload="metadata" playsinline></video></div>
+        <p class="video-caption">Overview: tourism readiness and visitor concentration across the 16 states at a glance.</p>
+        <div class="video-grid">
+          <figure>
+            <video src="assets/videos/ecosync-business-visitors.mp4" controls preload="metadata" playsinline></video>
+            <figcaption>Business and visitors: where domestic visitors go and how that lines up with business activity in each state.</figcaption>
+          </figure>
+          <figure>
+            <video src="assets/videos/ecosync-costs.mp4" controls preload="metadata" playsinline></video>
+            <figcaption>Costs: transport cost analysis by state, backed by the LightGBM model.</figcaption>
+          </figure>
+          <figure>
+            <video src="assets/videos/ecosync-model-results.mp4" controls preload="metadata" playsinline></video>
+            <figcaption>Model results: the bidirectional LSTM forecast against the naive baseline, reported as it came out.</figcaption>
+          </figure>
+          <figure>
+            <video src="assets/videos/ecosync-what-if.mp4" controls preload="metadata" playsinline></video>
+            <figcaption>What-if planner: change the weights and watch the state ranking update.</figcaption>
+          </figure>
+        </div>
       </div>
-      <div class="body">
-        <h3>Ringgit Reality</h3>
-        <p>Inflation is high. It's also invisible.</p>
+      <div class="project-body">
+        <div class="project-meta">DOSM Datathon 2026 | August to October 2026</div>
+        <h3>EcoSync MY</h3>
+        <p class="project-lead">A tourism decision-support tool that integrates 10 official datasets (DOSM, OpenDOSM, data.gov.my, Tourism Malaysia) to analyse tourism readiness and socioeconomic conditions across 16 Malaysian states. Team project with Metric Minds (4 members), where I was team leader, supervised by Ts. Khairul Azizan bin Suda.</p>
+        <ul class="project-points">
+          <li><strong>The problem:</strong> six states received 56.3% of 290.1 million domestic visits in 2025. Busy states face pressure on roads, transport and prices while quieter states miss the benefit.</li>
+          <li><strong>Three analytical engines:</strong> a weighted readiness ranking with state similarity, a bidirectional LSTM visitor forecast against a naive baseline, and a LightGBM transport cost model explained with SHAP.</li>
+          <li><strong>Power BI dashboard:</strong> 5 interactive tabs, 35 tables, 23 relationships and 92 DAX measures, with a What-If Planner where users change the weights and watch the state ranking update.</li>
+          <li><strong>Honest results:</strong> the simple baseline beat the neural network (about 2.5% error against 4.1%) and the transport model scored an R² of -0.17. Both are reported openly.</li>
+        </ul>
         <div class="tags">
           <span class="tag">Power BI</span>
           <span class="tag">DAX</span>
-          <span class="tag">OpenDOSM API</span>
+          <span class="tag">LSTM</span>
+          <span class="tag">LightGBM</span>
+          <span class="tag">SHAP</span>
+          <span class="tag">Python</span>
+        </div>
+        <div class="project-links">
+          <a class="btn primary" href="https://github.com/syawaladon/ecosync-my" target="_blank">View repo</a>
+          <a class="btn" href="ecosync-my.html">Case study</a>
         </div>
       </div>
-    </a>
+    </article>
 
-    <a href="econsgpt.html" class="project-card">
-      <div class="media">
-        <video autoplay loop muted playsinline src="assets/videos/text-to-sql.mp4"></video>
+    <article class="project" data-project="ringgit-reality">
+      <div class="project-media">
+        <div class="video-frame"><video src="assets/videos/reality-calculator.mp4" autoplay loop muted playsinline></video></div>
       </div>
-      <div class="body">
-        <h3>EconsGPT</h3>
-        <p>The job was never the data. It was the interpretation.</p>
+      <div class="project-body">
+        <div class="project-meta">July 2026</div>
+        <h3>Ringgit Reality: Malaysian Economic Indicators Dashboard</h3>
+        <p class="project-lead">A 4-page Power BI dashboard that tracks Malaysian CPI, OPR and fuel prices using the OpenDOSM and BNM APIs, with category breakdowns and state-level map visualisations.</p>
+        <ul class="project-points">
+          <li><strong>Reality Calculator:</strong> a DAX-based tool that converts salary and inflation data into a plain-language insight.</li>
+          <li><strong>Finding:</strong> Putrajaya residents needed RM2,013 in June 2026 to match RM1,700 from February 2020.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Power BI</span>
+          <span class="tag">DAX</span>
+          <span class="tag">Power Query</span>
+          <span class="tag">OpenDOSM API</span>
+          <span class="tag">BNM API</span>
+        </div>
+        <div class="project-links">
+          <a class="btn primary" href="https://github.com/syawaladon/ringgit-reality" target="_blank">View repo</a>
+          <a class="btn" href="ringgit-reality.html">Case study</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project" data-project="econsgpt">
+      <div class="project-media">
+        <div class="video-frame"><video src="assets/videos/text-to-sql.mp4" autoplay loop muted playsinline></video></div>
+      </div>
+      <div class="project-body">
+        <div class="project-meta">June 2026</div>
+        <h3>EconsGPT: Economic Intelligence MVP</h3>
+        <p class="project-lead">Interactive Streamlit dashboards with three Ollama AI assistants (text-to-SQL, economic interpreter and country report) for exploring 500+ World Bank API macroeconomic indicators across G20 economies.</p>
+        <ul class="project-points">
+          <li><strong>Forecasting:</strong> XGBoost models for GDP, unemployment and inflation with an R² of up to 0.95.</li>
+          <li><strong>Recession classifier:</strong> a Random Forest model with 91.2% accuracy and a 0.89 F1 score.</li>
+          <li><strong>Clustering:</strong> K-Means grouping G20 economies into 3 tiers.</li>
+        </ul>
         <div class="tags">
           <span class="tag">Python</span>
-          <span class="tag">XGBoost</span>
           <span class="tag">Streamlit</span>
+          <span class="tag">XGBoost</span>
+          <span class="tag">Random Forest</span>
+          <span class="tag">K-Means</span>
+          <span class="tag">Ollama</span>
+          <span class="tag">SQLite</span>
+        </div>
+        <div class="project-links">
+          <a class="btn primary" href="https://github.com/syawaladon" target="_blank">View repo</a>
+          <a class="btn" href="econsgpt.html">Case study</a>
         </div>
       </div>
-    </a>
+    </article>
+  </section>
 
-  </div>
+  <section id="skills">
+    <p class="section-label">Skills</p>
+    <div class="stack-grid">
+      <div class="stack-card">
+        <h4>Programming and Machine Learning</h4>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">SQL</span>
+          <span class="tag">DAX</span>
+          <span class="tag">Pandas</span>
+          <span class="tag">Scikit-learn</span>
+          <span class="tag">XGBoost</span>
+          <span class="tag">Random Forest</span>
+          <span class="tag">K-Means</span>
+        </div>
+      </div>
+      <div class="stack-card">
+        <h4>Visualisation and Tools</h4>
+        <div class="tags">
+          <span class="tag">Power BI</span>
+          <span class="tag">Excel</span>
+          <span class="tag">Plotly</span>
+          <span class="tag">Matplotlib</span>
+          <span class="tag">Streamlit</span>
+          <span class="tag">Git</span>
+          <span class="tag">REST APIs</span>
+          <span class="tag">Ollama</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="leadership">
+    <p class="section-label">Leadership</p>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h4>Vice President, Analytics &amp; Economics Association (UniKL)</h4>
+        <span class="entry-date">December 2025 to December 2026</span>
+      </div>
+      <p>Led a 19-member executive committee that ran 6 academic programmes for 120 students this term. Deputised for the president and liaised with the club advisor.</p>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h4>Project Director, Python Workshop: Participants Edition</h4>
+        <span class="entry-date">September 2026</span>
+      </div>
+      <p>Directed a 4-day, 16-hour workshop with nine facilitators covering data analysis, visualisation and financial data exploration. All 30 participants completed a hands-on savings projection exercise.</p>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h4>Project Co-Director, Python Training-of-Trainer</h4>
+        <span class="entry-date">May 2026</span>
+      </div>
+      <p>Delivered a 4-day, 16-hour Python programme to nine committee members, who then all facilitated the participants' workshop.</p>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <p class="section-label">Certifications</p>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h4>Associate Data Analyst in SQL</h4>
+        <span class="entry-date">DataCamp | August 2026</span>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <h4>Associate Data Scientist in Python</h4>
+        <span class="entry-date">DataCamp | August 2026</span>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <h4>Google Data Analytics Professional Certificate</h4>
+        <span class="entry-date">Coursera | December 2026</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-card">
+    <p class="section-label">Contact</p>
+    <p class="contact-lead">Available for a data analytics or data science internship from 1 March 2027 to 18 June 2027.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="mailto:syawaluddin.adzran@gmail.com">syawaluddin.adzran@gmail.com</a>
+      <a class="btn" href="assets/resume.pdf" target="_blank">Download Resume</a>
+      <a class="btn" href="https://github.com/syawaladon" target="_blank">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/muhammad-syawaluddin-bin-adzran" target="_blank">LinkedIn</a>
+    </div>
+  </section>
 
   <div class="footer">
-    <a href="https://github.com/syawaladon" target="_blank">GitHub</a>
-    <a href="https://www.linkedin.com/in/muhammad-syawaluddin-bin-adzran" target="_blank">LinkedIn</a>
-    <a href="mailto:YOUR_EMAIL">Email</a>
+    <span>Muhammad Syawaluddin Bin Adzran</span>
   </div>
 
 </div>
+
 </body>
 </html>
