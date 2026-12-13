@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ringgit Reality — Syawaluddin</title>
+<title>Ringgit Reality | Syawal</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -30,7 +30,7 @@
 
   <div class="opening-cta">
     <p class="headline">Inflation is high. It's also invisible.</p>
-    <p>Everyone feels it — nobody sees it. This dashboard turns abstract inflation numbers into something concrete: what your own salary is actually worth today.</p>
+    <p>Everyone feels it, nobody sees it. This dashboard turns abstract inflation numbers into something concrete: what your own salary is actually worth today.</p>
   </div>
 
   <div class="beat">
@@ -38,9 +38,9 @@
       <video autoplay loop muted playsinline src="assets/videos/reality-calculator.mp4"></video>
     </div>
     <h3>Reality Calculator</h3>
-    <div class="field"><span class="label">Problem:</span> <span class="value">A salary that looked fine two years ago might not stretch as far today — but most people never see that gap in concrete terms.</span></div>
+    <div class="field"><span class="label">Problem:</span> <span class="value">A salary that looked fine two years ago might not stretch as far today, but most people never see that gap in concrete terms.</span></div>
     <div class="field"><span class="label">What I built:</span> <span class="value">An interactive calculator where you enter a salary, a date, and a state, and see what that salary is really worth today after inflation.</span></div>
-    <div class="field"><span class="label">Decision:</span> <span class="value">Built state-level granularity in deliberately, since inflation in Malaysia isn't uniform — a ringgit doesn't stretch the same in Selangor as it does in Sabah.</span></div>
+    <div class="field"><span class="label">Decision:</span> <span class="value">Built state-level granularity in deliberately, since inflation in Malaysia isn't uniform, a ringgit doesn't stretch the same in Selangor as it does in Sabah.</span></div>
     <div class="field"><span class="label">What's next:</span> <span class="value">Add category-level breakdown (food, transport, housing) so the number comes with a "why."</span></div>
   </div>
 
@@ -49,7 +49,7 @@
       <video autoplay loop muted playsinline src="assets/videos/national-overview.mp4"></video>
     </div>
     <h3>National overview</h3>
-    <div class="field"><span class="label">Problem:</span> <span class="value">CPI, OPR, and fuel prices are usually reported separately — you rarely see them together, telling one story.</span></div>
+    <div class="field"><span class="label">Problem:</span> <span class="value">CPI, OPR, and fuel prices are usually reported separately, you rarely see them together, telling one story.</span></div>
     <div class="field"><span class="label">What I built:</span> <span class="value">A single overview page combining national CPI trends, the current OPR (via Bank Negara's OpenAPI), and fuel pricing.</span></div>
     <div class="field"><span class="label">Decision:</span> <span class="value">Pulled OPR live via a looping Power Query function rather than hardcoding values, so the page stays current as rates change.</span></div>
     <div class="field"><span class="label">What's next:</span> <span class="value">Add short annotations explaining why OPR moved at key points.</span></div>
@@ -60,9 +60,9 @@
       <video autoplay loop muted playsinline src="assets/videos/category-breakdown.mp4"></video>
     </div>
     <h3>Category breakdown</h3>
-    <div class="field"><span class="label">Problem:</span> <span class="value">"Inflation is up 3%" hides where it's actually hurting — everyone's basket is different.</span></div>
+    <div class="field"><span class="label">Problem:</span> <span class="value">"Inflation is up 3%" hides where it's actually hurting, everyone's basket is different.</span></div>
     <div class="field"><span class="label">What I built:</span> <span class="value">A category-level breakdown showing which spending categories are driving inflation, ranked rather than trended.</span></div>
-    <div class="field"><span class="label">Decision:</span> <span class="value">Switched from trend lines to ranked bar charts — a trend line implied comparison across categories over time, which wasn't the story; ranking by current impact was clearer.</span></div>
+    <div class="field"><span class="label">Decision:</span> <span class="value">Switched from trend lines to ranked bar charts, a trend line implied comparison across categories over time, which wasn't the story; ranking by current impact was clearer.</span></div>
     <div class="field"><span class="label">What's next:</span> <span class="value">Let users filter this by their own rough spending profile.</span></div>
   </div>
 
@@ -71,7 +71,7 @@
       <video autoplay loop muted playsinline src="assets/videos/state-map.mp4"></video>
     </div>
     <h3>State breakdown with filled map</h3>
-    <div class="field"><span class="label">Problem:</span> <span class="value">National inflation numbers erase regional differences — cost-of-living pressure isn't the same in Kuala Lumpur as it is in Kelantan.</span></div>
+    <div class="field"><span class="label">Problem:</span> <span class="value">National inflation numbers erase regional differences, cost-of-living pressure isn't the same in Kuala Lumpur as it is in Kelantan.</span></div>
     <div class="field"><span class="label">What I built:</span> <span class="value">A filled map of Malaysia showing inflation by state, letting the regional variation speak for itself visually.</span></div>
     <div class="field"><span class="label">Decision:</span> <span class="value">Built on dedicated state-level CPI datasets rather than a combined table, avoiding a duplication bug where rows multiplied per date.</span></div>
     <div class="field"><span class="label">What's next:</span> <span class="value">Add a state-to-state comparison view.</span></div>

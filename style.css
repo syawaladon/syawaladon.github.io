@@ -43,20 +43,20 @@ a { color: inherit; }
   font-size: 1.05rem;
   color: var(--text-primary);
 }
+.nav .links { display: flex; flex-wrap: wrap; gap: 0.3rem 1.4rem; }
 .nav .links a {
   color: var(--text-secondary);
   text-decoration: none;
-  margin-left: 1.5rem;
   font-size: 0.95rem;
 }
-.nav .links a:first-child { margin-left: 0; }
 .nav .links a:hover { color: var(--accent); }
 
 /* Hero */
 .hero { padding: 3rem 0 2.25rem; }
 .hero .name {
-  font-size: 2.15rem;
+  font-size: clamp(1.35rem, 5.6vw, 2.15rem);
   font-weight: 700;
+  line-height: 1.2;
   margin: 0 0 0.65rem;
   letter-spacing: -0.01em;
 }
@@ -110,50 +110,6 @@ a { color: inherit; }
   color: var(--accent);
 }
 .stack-card .tags { gap: 0.4rem; }
-
-/* Landing project cards */
-.projects-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.5rem;
-  margin-bottom: 2rem;
-}
-@media (max-width: 640px) {
-  .projects-grid { grid-template-columns: 1fr; }
-}
-
-.project-card {
-  background: var(--surface);
-  border: 1.5px solid var(--accent);
-  border-radius: 14px;
-  overflow: hidden;
-  text-decoration: none;
-  color: inherit;
-  display: block;
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
-}
-.project-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(15,110,86,0.12); }
-
-.project-card .media {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  background: #0d0d0d;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.project-card .media video,
-.project-card .media img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  display: block;
-}
-
-.project-card .body { padding: 1.4rem 1.6rem 1.6rem; }
-.project-card h3 { margin: 0 0 0.5rem; font-size: 1.3rem; }
-.project-card p { margin: 0 0 1rem; color: var(--text-secondary); font-size: 1rem; }
 
 .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .tag {
@@ -219,28 +175,34 @@ a { color: inherit; }
   padding: 1.75rem;
   margin-bottom: 1.75rem;
 }
-.beat .media {
+/* One fixed shape per media type, so every box lines up on every page */
+.beat .media,
+.project-media {
   width: 100%;
+  aspect-ratio: 16 / 9;
   border-radius: 10px;
   overflow: hidden;
   background: #0d0d0d;
   margin-bottom: 1.4rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
-.beat .media video {
-  width: 100%;
-  height: auto;
-  max-height: 480px;
-  object-fit: contain;
+.beat .media video,
+.project-media video {
   display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
-.beat .media img {
-  width: 100%;
-  height: auto;
-  object-fit: contain;
+.beat .media.chart {
+  aspect-ratio: 16 / 10;
+  background: #fff;
+  border: 1px solid var(--border);
+  padding: 0.35rem;
+}
+.beat .media.chart img {
   display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 .beat h3 { margin: 0 0 0.9rem; font-size: 1.25rem; }
 .beat .field { margin-bottom: 0.65rem; font-size: 0.98rem; }
@@ -347,46 +309,14 @@ section { margin-bottom: 2.75rem; }
 .about-card .small { font-size: 0.93rem; }
 .about-card strong { color: var(--text-primary); }
 
-/* Projects */
+/* Projects (landing page) */
 .project {
   background: var(--surface);
   border: 1.5px solid var(--accent);
   border-radius: 14px;
-  overflow: hidden;
+  padding: 1.75rem;
   margin-bottom: 1.75rem;
 }
-.project-media { background: #0d0d0d; }
-.video-item { margin: 0; }
-.video-item + .video-item { border-top: 1px solid #2a2a2a; }
-.video-frame {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  background: #0d0d0d;
-}
-.video-frame video,
-.video-frame iframe {
-  width: 100%;
-  height: 100%;
-  border: 0;
-  display: block;
-  object-fit: contain;
-}
-.video-missing {
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #9a9a94;
-  font-size: 0.9rem;
-}
-.video-item figcaption {
-  padding: 0.7rem 1.4rem 0.85rem;
-  font-size: 0.88rem;
-  color: #c9c9c3;
-  background: #161616;
-}
-
-.project-body { padding: 1.5rem 1.75rem 1.75rem; }
 .project-meta {
   font-size: 0.8rem;
   font-weight: 600;
@@ -436,53 +366,6 @@ section { margin-bottom: 2.75rem; }
 .contact-card .section-label { color: var(--accent); }
 .contact-lead { margin: 0; font-size: 1.05rem; color: var(--text-primary); }
 
-/* Tabs for projects with several videos */
-.video-tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  padding: 0.75rem 1.1rem;
-  background: #161616;
-  border-top: 1px solid #2a2a2a;
-}
-.video-tabs button {
-  font: inherit;
-  font-size: 0.82rem;
-  padding: 0.4rem 0.8rem;
-  border: 1px solid #3a3a3a;
-  border-radius: 999px;
-  background: transparent;
-  color: #c9c9c3;
-  cursor: pointer;
-}
-.video-tabs button:hover { border-color: #5fcfae; color: #fff; }
-.video-tabs button.active { background: #0F6E56; border-color: #0F6E56; color: #fff; }
-
-/* Plain-HTML video layout (no JavaScript) */
-.video-caption {
-  margin: 0;
-  padding: 0.7rem 1.4rem 0.85rem;
-  font-size: 0.88rem;
-  color: #c9c9c3;
-  background: #161616;
-}
-.video-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1px;
-  background: #2a2a2a;
-  border-top: 1px solid #2a2a2a;
-}
-@media (max-width: 640px) { .video-grid { grid-template-columns: 1fr; } }
-.video-grid figure { margin: 0; background: #0d0d0d; }
-.video-grid video { width: 100%; aspect-ratio: 16 / 9; display: block; object-fit: contain; background: #0d0d0d; }
-.video-grid figcaption {
-  padding: 0.6rem 1rem 0.75rem;
-  font-size: 0.82rem;
-  color: #c9c9c3;
-  background: #161616;
-}
-
 /* Stat row (case study pages) */
 .stat-row {
   display: grid;
@@ -500,3 +383,27 @@ section { margin-bottom: 2.75rem; }
 }
 .stat strong { display: block; font-size: 1.5rem; color: var(--accent); line-height: 1.2; }
 .stat span { font-size: 0.78rem; color: var(--text-secondary); }
+
+/* Shared polish */
+img, video { max-width: 100%; }
+a:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Phone layout */
+@media (max-width: 640px) {
+  .wrap { padding: 0 1.1rem; }
+  .nav { padding: 1.1rem 0; }
+  .nav .links { width: 100%; justify-content: space-between; gap: 0.3rem 0.5rem; }
+  .nav .links a { font-size: 0.82rem; }
+  .hero { padding: 1.5rem 0 1.75rem; }
+  .hero .headline { font-size: 1.02rem; }
+  .philosophy, .about-card, .contact-card { padding: 1.2rem 1.15rem; }
+  .beat, .project, .summary-beat { padding: 1.1rem; }
+  .project-body h3 { font-size: 1.2rem; }
+  .project-header { padding-top: 1rem; }
+  .project-header h1 { font-size: 1.6rem; }
+  .opening-cta .headline { font-size: 1.15rem; }
+  .stat-row .stat:last-child { grid-column: 1 / -1; }
+  .entry-head { flex-direction: column; gap: 0.15rem; }
+  .closing-cta a { display: block; margin: 0.5rem 0; }
+}

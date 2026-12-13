@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Economic Machine — Syawaluddin</title>
+<title>Economic Machine | Syawal</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -30,48 +30,48 @@
 
   <div class="opening-cta">
     <p class="headline">Knowing today's numbers is one thing. Knowing next year's is another.</p>
-    <p>Forecasting isn't just a modeling exercise — it's the difference between reacting to an economy and anticipating it. This is where EconsGPT stops describing the present and starts forecasting what's next.</p>
+    <p>Forecasting isn't just a modeling exercise, it's the difference between reacting to an economy and anticipating it. This is where EconsGPT stops describing the present and starts forecasting what's next.</p>
   </div>
 
   <div class="system-note">
-    Part of a connected system — this forecasting layer works alongside <a href="economic-analysis.html">Economic Analysis</a>, which handles AI interpretation, and <a href="economic-dashboard.html">Economic Dashboard</a>, which handles visualization. See the full picture on the <a href="econsgpt.html">EconsGPT hub page</a>.
+    Part of a connected system, this forecasting layer works alongside <a href="economic-analysis.html">Economic Analysis</a>, which handles AI interpretation, and <a href="economic-dashboard.html">Economic Dashboard</a>, which handles visualization. See the full picture on the <a href="econsgpt.html">EconsGPT hub page</a>.
   </div>
 
   <div class="beat">
-    <div class="media">
-      <img src="assets/images/machine-gdp-forecast.png" alt="Predicted versus actual GDP per capita on the test set">
+    <div class="media chart">
+      <img loading="lazy" src="assets/images/machine-gdp-forecast.png" alt="Predicted versus actual GDP per capita on the test set">
     </div>
     <h3>Forecasting Models</h3>
-    <div class="field"><span class="label">Problem:</span> <span class="value">Most public economic dashboards show history — very few attempt to forecast where an indicator is headed next.</span></div>
-    <div class="field"><span class="label">What I built:</span> <span class="value">Three separate XGBoost forecasting models predicting next-year GDP per capita, inflation, and unemployment per country, pre-trained on 2010–2024 World Bank data.</span></div>
-    <div class="field"><span class="label">Decision:</span> <span class="value">Trained separate models per indicator rather than one multi-output model, since each has different volatility and drivers — GDP forecasting reached an R² of 0.945, and keeping models independent made that easier to isolate and trust.</span></div>
+    <div class="field"><span class="label">Problem:</span> <span class="value">Most public economic dashboards show history, very few attempt to forecast where an indicator is headed next.</span></div>
+    <div class="field"><span class="label">What I built:</span> <span class="value">Three separate XGBoost forecasting models predicting next-year GDP per capita, inflation, and unemployment per country, pre-trained on 2010 to 2024 World Bank data.</span></div>
+    <div class="field"><span class="label">Decision:</span> <span class="value">Trained separate models per indicator rather than one multi-output model, since each has different volatility and drivers, GDP forecasting reached an R² of 0.945, and keeping models independent made that easier to isolate and trust.</span></div>
     <div class="field"><span class="label">What's next:</span> <span class="value">Extend the training window and add quarterly, not just annual, granularity.</span></div>
   </div>
 
   <div class="beat">
-    <div class="media">
-      <img src="assets/images/machine-confusion-matrix.png" alt="Confusion matrix for the recession risk classifier on the test set">
+    <div class="media chart">
+      <img loading="lazy" src="assets/images/machine-confusion-matrix.png" alt="Confusion matrix for the recession risk classifier on the test set">
     </div>
     <h3>Recession Risk Classifier</h3>
-    <div class="field"><span class="label">Problem:</span> <span class="value">Recession risk is usually discussed qualitatively — rarely quantified per country in an accessible way.</span></div>
+    <div class="field"><span class="label">Problem:</span> <span class="value">Recession risk is usually discussed qualitatively, rarely quantified per country in an accessible way.</span></div>
     <div class="field"><span class="label">What I built:</span> <span class="value">A Random Forest classifier estimating recession probability from GDP growth, inflation, and unemployment, reaching 91% accuracy on the test set.</span></div>
-    <div class="field"><span class="label">Decision:</span> <span class="value">Prioritized precision (95%) over recall (84%) — the model is more cautious about missing a real recession than about raising a false alarm, a deliberate tradeoff since a false "recession incoming" signal is costlier to trust.</span></div>
+    <div class="field"><span class="label">Decision:</span> <span class="value">Prioritized precision (95%) over recall (84%), the model is more cautious about missing a real recession than about raising a false alarm, a deliberate tradeoff since a false "recession incoming" signal is costlier to trust.</span></div>
     <div class="field"><span class="label">What's next:</span> <span class="value">Add explainability (SHAP values) so users see why a country is flagged high-risk, not just the score.</span></div>
   </div>
 
   <div class="beat">
-    <div class="media">
-      <img src="assets/images/machine-cluster-scatter.png" alt="PCA scatter plot of country clusters based on GDP, inflation, and unemployment">
+    <div class="media chart">
+      <img loading="lazy" src="assets/images/machine-cluster-scatter.png" alt="PCA scatter plot of country clusters based on GDP, inflation, and unemployment">
     </div>
     <h3>Country Clustering</h3>
     <div class="field"><span class="label">Problem:</span> <span class="value">Comparing 20 countries one-by-one misses the bigger picture of which economies actually behave alike.</span></div>
-    <div class="field"><span class="label">What I built:</span> <span class="value">K-Means clustering (k=3) grouping G20 countries by economic similarity, visualized via PCA — revealing distinct groups like a hyperinflation outlier, stable/emerging economies, and a high-unemployment outlier.</span></div>
+    <div class="field"><span class="label">What I built:</span> <span class="value">K-Means clustering (k=3) grouping G20 countries by economic similarity, visualized via PCA, revealing distinct groups like a hyperinflation outlier, stable/emerging economies, and a high-unemployment outlier.</span></div>
     <div class="field"><span class="label">Decision:</span> <span class="value">Used PCA specifically to make the 3-cluster structure interpretable in 2D, rather than leaving clusters as an abstract label.</span></div>
     <div class="field"><span class="label">What's next:</span> <span class="value">Let users see which specific features most define each cluster.</span></div>
   </div>
 
   <div class="closing-cta">
-    <a class="primary" href="https://economic-machine.streamlit.app/" target="_blank">Open live dashboard</a>
+    <a class="primary" href="https://YOUR-MACHINE-STREAMLIT-URL" target="_blank">Open live dashboard</a>
     <a href="https://github.com/syawaladon/economic-machine" target="_blank">View on GitHub</a>
     <a href="econsgpt.html">Back to EconsGPT</a>
     <a href="index.html">Back to portfolio</a>
